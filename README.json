@@ -19,7 +19,7 @@
             "open_issues": 13,
             "owner": "kriasoft",
             "repo": "react-starter-kit",
-            "stars": 23728,
+            "stars": 23727,
             "topics": [
               "better-auth",
               "boilerplate",
@@ -61,7 +61,7 @@
             "open_issues": 60,
             "owner": "nextjs",
             "repo": "saas-starter",
-            "stars": 16276,
+            "stars": 16279,
             "topics": [
               "nextjs",
               "postgres",
@@ -87,7 +87,7 @@
             "open_issues": 51,
             "owner": "boxyhq",
             "repo": "saas-starter-kit",
-            "stars": 4973,
+            "stars": 4972,
             "topics": [
               "boilerplate",
               "boilerplates",
@@ -167,7 +167,7 @@
             "open_issues": 5,
             "owner": "coremvp",
             "repo": "Hikari",
-            "stars": 389,
+            "stars": 388,
             "topics": [
               "nextjs",
               "stripe",
@@ -296,7 +296,7 @@
                 "open_issues": 4,
                 "owner": "ixartz",
                 "repo": "Next-js-Boilerplate",
-                "stars": 13100,
+                "stars": 13101,
                 "topics": [
                   "boilerplate",
                   "boilerplate-code",
@@ -390,10 +390,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T13:28:58Z",
-                "open_issues": 4,
+                "open_issues": 3,
                 "owner": "sahat",
                 "repo": "hackathon-starter",
-                "stars": 35258,
+                "stars": 35256,
                 "topics": [
                   "boilerplate",
                   "hackathon",
@@ -421,7 +421,7 @@
                 "open_issues": 36,
                 "owner": "graphile",
                 "repo": "starter",
-                "stars": 1831,
+                "stars": 1832,
                 "topics": [
                   "apollo-client",
                   "eslint",
@@ -592,11 +592,11 @@
                 "id": 398181340,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-14T16:33:28Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-28T16:08:10Z",
+                "open_issues": 0,
                 "owner": "fullstackhero",
                 "repo": "dotnet-starter-kit",
-                "stars": 6868,
+                "stars": 6870,
                 "topics": [
                   "aws",
                   "blazor",
@@ -655,6 +655,48 @@
           "description": null,
           "node_type": "group",
           "title": ".NET Core"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
+              "title": "go-rest-template",
+              "description": "Go REST API starter with chi, an OpenAPI 3.1 contract with request validation, JWT auth with refresh rotation, PostgreSQL or SQLite, Prometheus metrics and an init tool that removes unused features.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Go REST API template you can cut down to what you need: OpenAPI 3.1 contract, JWT auth with refresh rotation, PostgreSQL/SQLite, observability, and an init tool that removes what you do not use",
+                "homepage": "https://antoniopaya22.github.io/go-rest-template/",
+                "id": 284009823,
+                "language": "Go",
+                "license": "MIT",
+                "last_commit": "2026-11-25T05:18:15Z",
+                "open_issues": 4,
+                "owner": "antoniopaya22",
+                "repo": "go-rest-template",
+                "stars": 176,
+                "topics": [
+                  "api-template",
+                  "backend",
+                  "boilerplate",
+                  "chi",
+                  "clean-architecture",
+                  "go",
+                  "golang",
+                  "jwt",
+                  "openapi",
+                  "openapi3",
+                  "postgresql",
+                  "prometheus",
+                  "rest-api"
+                ]
+              },
+              "first_seen": "2026-11-28T21:17:33.052Z"
+            }
+          ],
+          "description": null,
+          "node_type": "group",
+          "title": "Go"
         }
       ],
       "title": "Web Development"
@@ -676,11 +718,11 @@
                 "id": 51148780,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T17:41:46Z",
+                "last_commit": "2026-11-28T01:25:31Z",
                 "open_issues": 231,
                 "owner": "android",
                 "repo": "architecture-samples",
-                "stars": 45916,
+                "stars": 45919,
                 "topics": [
                   "android",
                   "android-architecture",
@@ -749,7 +791,7 @@
                 "open_issues": 40,
                 "owner": "infinitered",
                 "repo": "ignite",
-                "stars": 19954,
+                "stars": 19958,
                 "topics": [
                   "boilerplate",
                   "cli",
@@ -814,7 +856,7 @@
                 "open_issues": 8,
                 "owner": "obytes",
                 "repo": "react-native-template-obytes",
-                "stars": 4383,
+                "stars": 4385,
                 "topics": [
                   "android",
                   "boilerplate",
@@ -920,7 +962,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:18:32.367Z",
+    "last_updated": "2026-11-28T21:17:33.052Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of production-ready and free SaaS boilerplates and starter templates. Build your next software-as-a-service project with battle-tested open source foundations.",
@@ -928,11 +970,11 @@
       "id": 886124544,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-10-18T13:51:30Z",
-      "open_issues": 2,
+      "last_commit": "2026-11-28T19:28:15Z",
+      "open_issues": 1,
       "owner": "EinGuterWaran",
       "repo": "awesome-opensource-boilerplates",
-      "stars": 1995,
+      "stars": 1996,
       "topics": [
         "awesome",
         "awesome-list",
@@ -950,7 +992,7 @@
         "templates"
       ]
     },
-    "original_repository_sha": "b5319e13e12c53b4f7859928e85d7a19f897aebd",
+    "original_repository_sha": "bd457f11738bff6626f94138832e8228365be523",
     "enhanced_repository": "enhansome/enhansome-opensource-boilerplates",
     "enhanced_repository_description": null,
     "title": "Awesome Open Source SaaS Boilerplates with stars"
