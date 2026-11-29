@@ -19,7 +19,7 @@
             "open_issues": 13,
             "owner": "kriasoft",
             "repo": "react-starter-kit",
-            "stars": 23727,
+            "stars": 23728,
             "topics": [
               "better-auth",
               "boilerplate",
@@ -61,7 +61,7 @@
             "open_issues": 60,
             "owner": "nextjs",
             "repo": "saas-starter",
-            "stars": 16279,
+            "stars": 16282,
             "topics": [
               "nextjs",
               "postgres",
@@ -87,7 +87,7 @@
             "open_issues": 51,
             "owner": "boxyhq",
             "repo": "saas-starter-kit",
-            "stars": 4972,
+            "stars": 4973,
             "topics": [
               "boilerplate",
               "boilerplates",
@@ -167,7 +167,7 @@
             "open_issues": 5,
             "owner": "coremvp",
             "repo": "Hikari",
-            "stars": 388,
+            "stars": 389,
             "topics": [
               "nextjs",
               "stripe",
@@ -345,7 +345,7 @@
                 "open_issues": 15,
                 "owner": "scosman",
                 "repo": "CMSaasStarter",
-                "stars": 2372,
+                "stars": 2374,
                 "topics": [
                   "boilerplate",
                   "cloudflare",
@@ -393,7 +393,7 @@
                 "open_issues": 3,
                 "owner": "sahat",
                 "repo": "hackathon-starter",
-                "stars": 35256,
+                "stars": 35257,
                 "topics": [
                   "boilerplate",
                   "hackathon",
@@ -596,7 +596,7 @@
                 "open_issues": 0,
                 "owner": "fullstackhero",
                 "repo": "dotnet-starter-kit",
-                "stars": 6870,
+                "stars": 6869,
                 "topics": [
                   "aws",
                   "blazor",
@@ -635,7 +635,7 @@
                 "open_issues": 1,
                 "owner": "mikolaj-jankowski",
                 "repo": "Clean-Architecture-And-Domain-Driven-Design-Solution-Template",
-                "stars": 298,
+                "stars": 299,
                 "topics": [
                   "aspire-dashboard",
                   "clean-architecture",
@@ -791,7 +791,7 @@
                 "open_issues": 40,
                 "owner": "infinitered",
                 "repo": "ignite",
-                "stars": 19958,
+                "stars": 19957,
                 "topics": [
                   "boilerplate",
                   "cli",
@@ -962,7 +962,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:17:33.052Z",
+    "last_updated": "2026-11-29T21:26:45.438Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of production-ready and free SaaS boilerplates and starter templates. Build your next software-as-a-service project with battle-tested open source foundations.",
