@@ -19,7 +19,7 @@
             "open_issues": 13,
             "owner": "kriasoft",
             "repo": "react-starter-kit",
-            "stars": 23728,
+            "stars": 23731,
             "topics": [
               "better-auth",
               "boilerplate",
@@ -61,7 +61,7 @@
             "open_issues": 60,
             "owner": "nextjs",
             "repo": "saas-starter",
-            "stars": 16282,
+            "stars": 16285,
             "topics": [
               "nextjs",
               "postgres",
@@ -87,7 +87,7 @@
             "open_issues": 51,
             "owner": "boxyhq",
             "repo": "saas-starter-kit",
-            "stars": 4973,
+            "stars": 4972,
             "topics": [
               "boilerplate",
               "boilerplates",
@@ -126,7 +126,7 @@
             "open_issues": 21,
             "owner": "nextacular",
             "repo": "nextacular",
-            "stars": 1397,
+            "stars": 1396,
             "topics": [
               "analytics",
               "backend",
@@ -296,7 +296,7 @@
                 "open_issues": 4,
                 "owner": "ixartz",
                 "repo": "Next-js-Boilerplate",
-                "stars": 13101,
+                "stars": 13100,
                 "topics": [
                   "boilerplate",
                   "boilerplate-code",
@@ -389,11 +389,11 @@
                 "id": 14370955,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T13:28:58Z",
+                "last_commit": "2026-11-30T13:29:06Z",
                 "open_issues": 3,
                 "owner": "sahat",
                 "repo": "hackathon-starter",
-                "stars": 35257,
+                "stars": 35258,
                 "topics": [
                   "boilerplate",
                   "hackathon",
@@ -463,7 +463,7 @@
                 "open_issues": 3,
                 "owner": "tedivm",
                 "repo": "robs_awesome_python_template",
-                "stars": 315,
+                "stars": 317,
                 "topics": [
                   "boilerplate",
                   "celery",
@@ -596,7 +596,7 @@
                 "open_issues": 0,
                 "owner": "fullstackhero",
                 "repo": "dotnet-starter-kit",
-                "stars": 6869,
+                "stars": 6870,
                 "topics": [
                   "aws",
                   "blazor",
@@ -618,6 +618,48 @@
                 ]
               },
               "first_seen": "2026-08-28T23:11:50.908Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Clean Minimal API",
+              "description": ".NET 10 Minimal API template with Clean Architecture, EF Core, Scalar, OpenTelemetry, and optional JWT auth.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A dotnet new template for an ASP.NET Core Minimal API built with a streamlined Clean Architecture on .NET 10.",
+                "homepage": "https://leanmeanclean.dev/minimalapi",
+                "id": 417006183,
+                "language": "C#",
+                "license": "MIT",
+                "last_commit": "2026-11-25T23:23:16Z",
+                "open_issues": 0,
+                "owner": "LeanMeanCleanApps",
+                "repo": "CleanMinimalApi",
+                "stars": 401,
+                "topics": [
+                  "agent-skills",
+                  "agents-md",
+                  "asp-net-core",
+                  "aspnetcore",
+                  "boilerplate",
+                  "clean-architecture",
+                  "cqrs",
+                  "csharp",
+                  "dotnet",
+                  "dotnet-template",
+                  "entity-framework-core",
+                  "mediator",
+                  "minimal-api",
+                  "openapi",
+                  "openapi3",
+                  "opentelemetry",
+                  "rest-api",
+                  "scalar",
+                  "starter-template",
+                  "template"
+                ]
+              },
+              "first_seen": "2026-12-01T04:11:40.861Z"
             },
             {
               "node_type": "item",
@@ -722,7 +764,7 @@
                 "open_issues": 231,
                 "owner": "android",
                 "repo": "architecture-samples",
-                "stars": 45919,
+                "stars": 45917,
                 "topics": [
                   "android",
                   "android-architecture",
@@ -791,7 +833,7 @@
                 "open_issues": 40,
                 "owner": "infinitered",
                 "repo": "ignite",
-                "stars": 19957,
+                "stars": 19956,
                 "topics": [
                   "boilerplate",
                   "cli",
@@ -820,7 +862,7 @@
                 "open_issues": 19,
                 "owner": "thecodingmachine",
                 "repo": "react-native-boilerplate",
-                "stars": 5560,
+                "stars": 5559,
                 "topics": [
                   "architecture",
                   "boilerplate",
@@ -856,7 +898,7 @@
                 "open_issues": 8,
                 "owner": "obytes",
                 "repo": "react-native-template-obytes",
-                "stars": 4385,
+                "stars": 4384,
                 "topics": [
                   "android",
                   "boilerplate",
@@ -889,8 +931,8 @@
                 "id": 135783988,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-15T11:07:44Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-01T02:09:14Z",
+                "open_issues": 3,
                 "owner": "wataru-maeda",
                 "repo": "react-native-boilerplate",
                 "stars": 524,
@@ -962,7 +1004,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:26:45.438Z",
+    "last_updated": "2026-12-01T04:11:40.861Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of production-ready and free SaaS boilerplates and starter templates. Build your next software-as-a-service project with battle-tested open source foundations.",
@@ -970,11 +1012,11 @@
       "id": 886124544,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-28T19:28:15Z",
-      "open_issues": 1,
+      "last_commit": "2026-11-30T15:12:46Z",
+      "open_issues": 0,
       "owner": "EinGuterWaran",
       "repo": "awesome-opensource-boilerplates",
-      "stars": 1996,
+      "stars": 2014,
       "topics": [
         "awesome",
         "awesome-list",
@@ -992,7 +1034,7 @@
         "templates"
       ]
     },
-    "original_repository_sha": "bd457f11738bff6626f94138832e8228365be523",
+    "original_repository_sha": "243684b12ec6faa8158fccdfad6a81bcc2883557",
     "enhanced_repository": "enhansome/enhansome-opensource-boilerplates",
     "enhanced_repository_description": null,
     "title": "Awesome Open Source SaaS Boilerplates with stars"
